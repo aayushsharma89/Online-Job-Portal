@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+   <style>
+            body{
+    background-color: lightskyblue;
+}
+h2{
+    text-align: center;
+    color: Red;
+}
+.cont{
+    text-align: center;
+    width: 500px;
+    height: 300px;
+    border: 2px solid black;
+    background-color:lightgray;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-top: 10px;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="cont">
+    <h2>Dashboard</h2>
+
+{% if role == 'admin' %}
+    <a href="/job_post">Post Job</a> <br><br>
+{% else %}
+<a href="/jobs">View Jobs</a>
+
+{% endif %}
+
+<a href="/upload_resume">Upload Resume</a> <br><br>
+<a href="/logout">Logout</a>
+    </div>
+</body>
+</html>

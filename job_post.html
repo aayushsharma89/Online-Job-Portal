@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post job</title>
+    <style>
+        body{
+    background-color: lightslategray;
+}
+h2{
+    text-align: center;
+    color: Red;
+}
+.cont{
+    width: 700px;
+    height: 300px;
+    border: 2px solid black;
+    background-color:lightseagreen;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 10px;
+    padding-left: 10px;
+    padding-top: 10px;
+    text-align: center;
+    
+}
+</style>
+</head>
+<body>
+    <div class="cont">
+    <form method="POST">
+    <h2>Post Job</h2>
+    <input type="text" name="title" placeholder="Job Title"> <br><br>
+    <textarea name="description" placeholder="About the job"></textarea> <br><br>
+    <input type="text" name="company" placeholder="Company"><br><br>
+
+    <button type="submit">Post</button>
+</form>
+</div>
+</body>
+</html>

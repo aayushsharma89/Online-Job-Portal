@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register form</title>
+    <style>
+        body{
+            background-color: rgb(24, 93, 172);
+        }
+        h2{
+           
+            text-align: center;
+        }
+        .cont{
+            text-align: center;
+            width: 500px;
+            height: 300px;
+            border: 2px solid black;
+            background-color:lightgray;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10px;
+            padding-left: 10px;
+            padding-top: 10px;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="cont">
+        <form method="POST">
+        <h2>Register</h2>
+        <input type="text" name="name" placeholder="Name" required> <br><br>
+        <input type="email" name="email" placeholder="Email" required> <br><br>
+        <input type="password" name="password" placeholder="password"  required > <br><br>
+
+        <select name="role">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+        </select>
+
+        <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
